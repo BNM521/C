@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BNM520 C 子集编译器模拟器</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">BNM520 C 子集编译器模拟器</div>
+      <div class="controls">
+        <select id="sampleSelect" title="示例代码"></select>
+        <button id="loadSample">加载示例</button>
+        <button id="runBtn" class="primary">运行</button>
+        <button id="stopBtn">停止</button>
+        <button id="stepBtn">单步</button>
+        <button id="continueBtn">继续</button>
+        <button id="resetBtn">重置</button>
+      </div>
+    </header>
+    <main class="main">
+      <section class="editor-pane">
+        <div class="gutter" id="gutter"></div>
+        <div class="editor-wrap">
+          <textarea id="code" spellcheck="false"></textarea>
+          <pre id="highlight" aria-hidden="true"></pre>
+        </div>
+      </section>
+      <section class="console-pane">
+        <div class="console" id="console"></div>
+        <div class="debug" id="debug"></div>
+      </section>
+    </main>
+    <footer class="bottombar">
+      <div class="input-area">
+        <input id="stdin" type="text" placeholder="程序运行时输入在此，回车或提交发送" />
+        <button id="submitInput">提交输入</button>
+      </div>
+      <div class="status" id="status"></div>
+    </footer>
+  </div>
+  <script src="cmini.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
